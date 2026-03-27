@@ -1,0 +1,170 @@
+/* .network-bg-box {
+  background-image: url('/controPanel/max-bg.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 16px;
+  min-height: 240px;
+  width: 100%;
+}
+
+.network-bg-box-phone {
+  background-image: url('/controPanel/phone/bg-phone.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 16px;
+  min-height: 240px;
+  width: 100%;
+} */
+
+
+.balance-img {
+  background-image: url('/controPanel/Balance-img.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 16px;
+  height: 112px;
+  min-height: 112px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.balance-img1 {
+  background-image: url('/controPanel/Balance-img1.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 16px;
+  height: 112px;
+  min-height: 112px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* .rewards-bg-box {
+  background-image: url('/controPanel/max-two.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+  border-radius: 16px;
+  min-height: 340px;
+  width: 100%;
+} */
+
+
+
+
+.glow-border-shadow:hover {
+  box-shadow: inset 0 0 15px rgba(98, 237, 255, 0.19);
+}
+
+
+.glow-border-shadow-or:hover {
+  box-shadow: inset 0 0 15px rgba(255, 215, 155, 0.19);
+}
+
+.glow-border {
+  position: relative;
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 16px;
+  color: #fff;
+  font-size: 16px;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background-image:
+    conic-gradient(from var(--border-gradient-angle, 0turn) at 50% 50%,
+      transparent, #27E6FF 14%, transparent 17%),
+    conic-gradient(from calc(var(--border-gradient-angle, 0turn) + 0.5turn) at 50% 50%,
+      transparent, #27E6FF 14%, transparent 17%);
+  background-blend-mode: screen;
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  z-index: -1;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+
+.glow-border:hover::before {
+  opacity: 1;
+  animation: buttonBorderSpin 5s linear infinite;
+}
+
+@keyframes buttonBorderSpin {
+  0% {
+    --border-gradient-angle: 0turn;
+  }
+
+  100% {
+    --border-gradient-angle: 1turn;
+  }
+}
+
+
+.glow-border-or {
+  position: relative;
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 16px;
+  color: #fff;
+  font-size: 16px;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.glow-border-or::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background-image:
+    conic-gradient(from var(--border-gradient-angle, 0turn) at 50% 50%,
+      transparent, rgba(255, 189, 118, 1) 14%, transparent 17%),
+    conic-gradient(from calc(var(--border-gradient-angle, 0turn) + 0.5turn) at 50% 50%,
+      transparent, rgba(255, 189, 118, 1) 14%, transparent 17%);
+  background-blend-mode: screen;
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  z-index: -1;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glow-border-or:hover::before {
+  opacity: 1;
+  animation: buttonBorderSpin 5s linear infinite;
+}
+
+@keyframes buttonBorderSpin {
+  0% {
+    --border-gradient-angle: 0turn;
+  }
+
+  100% {
+    --border-gradient-angle: 1turn;
+  }
+}

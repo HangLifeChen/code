@@ -1,0 +1,26 @@
+.question-list-wrap {
+  p {
+    margin: 5px 0;
+  }
+
+  button[data-slot='trigger'] {
+    .item-icon span {
+      transition: 0.3s;
+      position: absolute;
+      width: 16px;
+      height: 2px;
+      background: #fff;
+      transform: rotate(0deg);
+    }
+  }
+
+  button[aria-expanded='false'] .item-icon {
+    .symbol-1 {
+      transform: rotate(180deg);
+    }
+
+    .symbol-2 {
+      transform: rotate(270deg);
+    }
+  }
+}
